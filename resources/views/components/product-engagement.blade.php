@@ -10,8 +10,5 @@
     <span class="inline-flex items-center gap-1" title="Unique browser sessions visiting this product">
         <i class="fa-regular fa-eye" aria-hidden="true"></i> {{ number_format($product->visits_count ?? 0) }} visits
     </span>
-    <span class="inline-flex items-center gap-1" title="Quantity in delivered orders">
-        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> {{ number_format($product->sold_quantity ?? 0) }} sold
-    </span>
     <span data-like-error class="hidden w-full text-red-600" role="status"></span>
 </div>
