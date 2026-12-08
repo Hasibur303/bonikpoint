@@ -35,7 +35,7 @@
             <p class="truncate text-[11px] font-bold uppercase tracking-wide text-primary">{{ $product->category?->name }}</p>
             <span class="flex shrink-0 items-center gap-1.5 text-[11px] font-semibold {{ $product->stock > 0 ? 'text-green-700' : 'text-red-600' }}">
                 <span class="h-1.5 w-1.5 rounded-full {{ $product->stock > 0 ? 'bg-green-500' : 'bg-red-500' }}"></span>
-                {{ $product->stock > 0 ? 'In stock' : 'Sold out' }}
+                {{ $product->stock > 0 ? 'In stock' : 'Stock Out' }}
             </span>
         </div>
 
